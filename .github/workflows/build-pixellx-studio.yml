@@ -1,0 +1,32 @@
+name: Build Pixellx Studio
+on:
+  push:
+    branches: ['main']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Download source
+        run: |
+          curl -L -o src.zip "https://drive.usercontent.google.com/download?id=1pHZkYkXmTAv5SuvK4gPu6YbTkpUpfrxK&export=download&confirm=t"
+          unzip -q src.zip
+          ls pixellx-studio-app
+      - name: Build debug APK
+        working-directory: pixellx-studio-app
+        run: |
+          keytool -genkeypair -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          chmod +x gradlew
+          ./gradlew assembleDebug --console=plain
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp pixellx-studio-app/app/build/outputs/apk/debug/app-debug.apk Pixellx-Pro-Studio.apk
+          gh release create studio-v1 Pixellx-Pro-Studio.apk --repo ${{ github.repository }} --title "Pixellx Pro Studio v1" --notes "AI Studio source build" || gh release upload studio-v1 Pixellx-Pro-Studio.apk --repo ${{ github.repository }} --clobber
