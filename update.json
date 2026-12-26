@@ -1,1 +1,13 @@
-{"version":40,"url":"https://drive.usercontent.google.com/download?id=1lSNg8JuaPA3GbplazoJdsRIdwY9yAMJ_&export=download&confirm=t","message":"Pixellx Pro update","sha256":"41e10f3b6a561f6e5f8532a8a240d764526b6cfc53592494c16f3205cfecd201"}
+{
+ "version": 41,
+ "versionCode": 41,
+ "versionName": "1.9.8",
+ "url": "https://drive.usercontent.google.com/download?id=1zSE5bOazMz-Dp0z_pJjjMF47qXgngeKG&export=download&confirm=t",
+ "message": "Pixellx Pro v36: মূল অ্যাপের font, sticker, background, PNG যোগ হয়েছে, in-app auto update চালু",
+ "sha256": "f8fdd949456d112f004426c96f9bb80f17a65a2d40dbaa8f3a67469cc1b7226e",
+ "size": 285029600,
+ "patchUrl": "",
+ "patchSha256": "",
+ "patchSize": 0,
+ "baseSha256": ""
+}
