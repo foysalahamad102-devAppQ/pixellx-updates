@@ -1,13 +1,13 @@
 {
- "version": 45,
- "versionCode": 45,
- "versionName": "1.9.12",
- "url": "https://drive.usercontent.google.com/download?id=1l3_by8G8w8OxMTsAhrIgl8v7h3Vuk_Ok&export=download&confirm=t",
- "message": "Pixellx Pro v40: sticker option-e 4ta tab STICKERS/PNG/SOCIAL ICON/TYPOGRAPHY, typography alada vage",
- "sha256": "9c61cf126fa10dca354f2dd98b4fb1ba37081148a19eeb332ce8e379bd833757",
+ "version": 46,
+ "versionCode": 46,
+ "versionName": "1.9.13",
+ "url": "https://drive.usercontent.google.com/download?id=1WqO6aZxbueVFodWUe9m5DNFNXZ6O2RMW&export=download&confirm=t",
+ "message": "Pixellx Pro v41: update download cache fix, sticker 4ta tab",
+ "sha256": "85184b6426cb13c9e6834e27144162dabf4dafa64112af9be0ff69c46e8f7d53",
  "size": 293086736,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v39-to-v40/Pixellx-Pro-v39-to-v40.patch",
- "patchSha256": "6f05f3af2e22a7adf8514a3b5aed056217cff3206826810ca5c1c8cbb5b3a56c",
- "patchSize": 8563629,
- "baseSha256": "a3d989d65c3fdc98f4d53ab30ee1aaec0806448b2253fc62df2d9e197c7cf10a"
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v40-to-v41/Pixellx-Pro-v40-to-v41.patch",
+ "patchSha256": "e1d4409e1199c7b100d8483aba7c37ebc93eae7d8535f0b1e17b4a3afd457531",
+ "patchSize": 525342,
+ "baseSha256": "9c61cf126fa10dca354f2dd98b4fb1ba37081148a19eeb332ce8e379bd833757"
 }
