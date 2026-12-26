@@ -1,13 +1,13 @@
 {
- "version": 41,
- "versionCode": 41,
- "versionName": "1.9.8",
- "url": "https://drive.usercontent.google.com/download?id=1zSE5bOazMz-Dp0z_pJjjMF47qXgngeKG&export=download&confirm=t",
- "message": "Pixellx Pro v36: মূল অ্যাপের font, sticker, background, PNG যোগ হয়েছে, in-app auto update চালু",
- "sha256": "f8fdd949456d112f004426c96f9bb80f17a65a2d40dbaa8f3a67469cc1b7226e",
- "size": 285029600,
- "patchUrl": "",
- "patchSha256": "",
- "patchSize": 0,
- "baseSha256": ""
+ "version": 42,
+ "versionCode": 42,
+ "versionName": "1.9.9",
+ "url": "https://drive.usercontent.google.com/download?id=1C5RsJXrCj0jNC5TrTraMpVi370mWweqC&export=download&confirm=t",
+ "message": "Pixellx Pro v37: font-এর নাম ঠিক হয়েছে, বাংলা-English-আরবি ক্রমে সাজানো, হারানো font ফেরত",
+ "sha256": "138cd9b4445de76b5d3f1d903bdd81cb0d018e700a3b297a95034094de5bf1af",
+ "size": 295228957,
+ "patchUrl": "https://drive.usercontent.google.com/download?id=1gWSJ9rMq2gRHA02GfMGYAGRBJ2bMONpV&export=download&confirm=t",
+ "patchSha256": "06f3e6cf51530be83339acd9d8aafaed363978bff368952619b653c96f24369b",
+ "patchSize": 39092278,
+ "baseSha256": "f8fdd949456d112f004426c96f9bb80f17a65a2d40dbaa8f3a67469cc1b7226e"
 }
