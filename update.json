@@ -1,13 +1,13 @@
 {
- "version": 43,
- "versionCode": 43,
- "versionName": "1.9.10",
- "url": "https://drive.usercontent.google.com/download?id=1eWOpGP4o5REyEOxNjBOI3HqNEBx4N8J9&export=download&confirm=t",
- "message": "Pixellx Pro v38: update popup সুন্দর হয়েছে, percentage দেখাবে, popup থাকবে",
- "sha256": "42f8526f3dcc9f12a01b69c0b62208cce273468dde6e2634e2cdec4910036e7b",
- "size": 295237149,
- "patchUrl": "https://drive.usercontent.google.com/download?id=1KFb9i81zIOciF0FDq2ygatZJeou1GBec&export=download&confirm=t",
- "patchSha256": "f8e59d92d299eacfec5345cbdd8edfef347731fb2a8f183eed7b6ac03bd7e610",
- "patchSize": 526587,
- "baseSha256": "138cd9b4445de76b5d3f1d903bdd81cb0d018e700a3b297a95034094de5bf1af"
+ "version": 44,
+ "versionCode": 44,
+ "versionName": "1.9.11",
+ "url": "https://drive.usercontent.google.com/download?id=1aUohYwHUjM61uHgsK8PsmCZgFCz-LuZl&export=download&confirm=t",
+ "message": "Pixellx Pro v39: font তালিকা compact, Update Font প্রথমে, editor মূল অ্যাপের মতো, sticker/PNG/Social icon/Typography আলাদা ভাগ",
+ "sha256": "3327baf9379b833ef1de599e5258fb11baf4ac85abefc2f09b998036289f01a3",
+ "size": 293086516,
+ "patchUrl": "https://drive.usercontent.google.com/download?id=18xLlUJmM1QlgumWYwSpdtpdZ0-AyUIG4&export=download&confirm=t",
+ "patchSha256": "3624ae4996f387614027a0a98dd6a2bc825add8b5ccd6aca803f2e62358cf4e9",
+ "patchSize": 53057728,
+ "baseSha256": "42f8526f3dcc9f12a01b69c0b62208cce273468dde6e2634e2cdec4910036e7b"
 }
