@@ -1,13 +1,13 @@
 {
- "version": 50,
- "versionCode": 50,
- "versionName": "1.9.17",
- "url": "https://drive.usercontent.google.com/download?id=1PEPjw21mPDvmZjq9B_LvVrR4VUTDk8JN&export=download&confirm=t",
- "message": "Pixellx Pro v45: mul app er noise/stripe effect bosano hoyeche",
- "sha256": "23939b2ea821f8c402f1af19d5384d0d24b261051980e1062601a0b6b5aa715a",
- "size": 293988913,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v44-to-v45/Pixellx-Pro-v44-to-v45.patch",
- "patchSha256": "d2960df6efc2040bc750e214704c4434eabca4228f11506b520731ffad8d6188",
- "patchSize": 752578,
- "baseSha256": "1cf62a7404a94cf841359625f5fdb9d2040635ce3974ee30838f4b539125eb4b"
+ "version": 51,
+ "versionCode": 51,
+ "versionName": "1.9.18",
+ "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
+ "message": "Pixellx Pro v46: mul app er size preset rong bodle bosano, canvas er pasher sada jayga kalo",
+ "sha256": "cb20579009ccef02376451689c661639795d583375388d69b016b1b8cca4283a",
+ "size": 294088757,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v45-to-v46/Pixellx-Pro-v45-to-v46.patch",
+ "patchSha256": "d7f4f36b7ff4721833d555dba6b46c7e8d94ae3b28cddce99fb1246620af5429",
+ "patchSize": 4020130,
+ "baseSha256": "23939b2ea821f8c402f1af19d5384d0d24b261051980e1062601a0b6b5aa715a"
 }
