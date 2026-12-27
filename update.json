@@ -6,7 +6,7 @@
  "message": "Pixellx Pro v52: welcome dialog banglay Ocean rong, notun text-e bangla default lekha",
  "sha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617",
  "size": 294038101,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v50-to-v52b/Pixellx-Pro-v50-to-v52.patch",
+ "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v50-to-v52b/Pixellx-Pro-v50-to-v52.patch",
  "patchSha256": "6041cfdfff1b4afa4dde287398a5d1e2df4ebc6a40bbf3e257903e93a9991c6c",
  "patchSize": 3942122,
  "baseSha256": "1fcfb026d1ddf0eb5c051869c9c8a020bfac85da4c121c7519d5acbb030801be"
