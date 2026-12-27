@@ -1,13 +1,13 @@
 {
- "version": 56,
- "versionCode": 56,
- "versionName": "1.9.23",
+ "version": 57,
+ "versionCode": 57,
+ "versionName": "1.9.24",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v51: uporer lekha pura bosbe, dui pashe katbe na",
- "sha256": "7949ec3822e3393bd0d4c6bb59e0a3a1a192bdc0333d1276944b0e9627c260c4",
+ "message": "Pixellx Pro v52: welcome dialog banglay Ocean rong, notun text-e bangla default lekha",
+ "sha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617",
  "size": 294038101,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v50-to-v51/Pixellx-Pro-v50-to-v51.patch",
- "patchSha256": "152bb1c48e0ca4e1a9cc8535f666fb04f9d7b4e4f208e2314485253a97d9afa5",
- "patchSize": 521584,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v50-to-v52/Pixellx-Pro-v50-to-v52.patch",
+ "patchSha256": "6041cfdfff1b4afa4dde287398a5d1e2df4ebc6a40bbf3e257903e93a9991c6c",
+ "patchSize": 3942122,
  "baseSha256": "1fcfb026d1ddf0eb5c051869c9c8a020bfac85da4c121c7519d5acbb030801be"
 }
