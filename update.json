@@ -1,13 +1,13 @@
 {
- "version": 46,
- "versionCode": 46,
- "versionName": "1.9.13",
- "url": "https://drive.usercontent.google.com/download?id=1WqO6aZxbueVFodWUe9m5DNFNXZ6O2RMW&export=download&confirm=t",
- "message": "Pixellx Pro v41: update download cache fix, sticker 4ta tab",
- "sha256": "85184b6426cb13c9e6834e27144162dabf4dafa64112af9be0ff69c46e8f7d53",
- "size": 293086736,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v40-to-v41/Pixellx-Pro-v40-to-v41.patch",
- "patchSha256": "e1d4409e1199c7b100d8483aba7c37ebc93eae7d8535f0b1e17b4a3afd457531",
- "patchSize": 525342,
- "baseSha256": "9c61cf126fa10dca354f2dd98b4fb1ba37081148a19eeb332ce8e379bd833757"
+ "version": 47,
+ "versionCode": 47,
+ "versionName": "1.9.14",
+ "url": "https://drive.usercontent.google.com/download?id=1f5njKVnqoDKRtqBkkJAljnyeQJPV_JTg&export=download&confirm=t",
+ "message": "Pixellx Pro v42: sticker tab-e asol sticker, lekhar design typography-te",
+ "sha256": "64949c05d3a410d8167a8bc4a17fb17b936854a260ff2c294b3044f6f0ea1eba",
+ "size": 293086647,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v41-to-v42/Pixellx-Pro-v41-to-v42.patch",
+ "patchSha256": "07321b3a58b91b36db709bfee95d27360712d72f65c24216aa821dc9e857377a",
+ "patchSize": 32964069,
+ "baseSha256": "85184b6426cb13c9e6834e27144162dabf4dafa64112af9be0ff69c46e8f7d53"
 }
