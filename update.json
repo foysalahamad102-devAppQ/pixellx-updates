@@ -1,13 +1,13 @@
 {
- "version": 57,
- "versionCode": 57,
- "versionName": "1.9.24",
+ "version": 58,
+ "versionCode": 58,
+ "versionName": "1.9.25",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v52: welcome dialog banglay Ocean rong, notun text-e bangla default lekha",
- "sha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617",
- "size": 294038101,
- "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v49-to-v52/Pixellx-Pro-v49-to-v52.patch",
- "patchSha256": "684245f6b829cd8cd049d7cd1d7b5e3da244ef8dcbacee7a23e97baa73c3ace7",
- "patchSize": 4125372,
- "baseSha256": "52d92a18732c96cd28c553691e4acc8f8f1d28ef0cf28bfee80ca8ed349254c6"
+ "message": "Pixellx Pro v53: ONLINE IMPORT - online theke chobi canvas-e",
+ "sha256": "6459fe56e534be7eeaf2a41292797f2cca72656442ee548c3114ae0ecd1daa13",
+ "size": 294046293,
+ "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v52-to-v53/Pixellx-Pro-v52-to-v53.patch",
+ "patchSha256": "77c482672e0a0b4b12121c7f13c50bc44106e0256c6fa593b9827d81a7ad0518",
+ "patchSize": 532071,
+ "baseSha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617"
 }
