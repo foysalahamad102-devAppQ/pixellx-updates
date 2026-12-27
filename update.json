@@ -1,13 +1,13 @@
 {
- "version": 52,
- "versionCode": 52,
- "versionName": "1.9.19",
+ "version": 53,
+ "versionCode": 53,
+ "versionName": "1.9.20",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v47: purono PLP lal X fix, ager size preset sorano, upore notun logo design",
- "sha256": "7b2e9ec5de819019f1f17e540270a1195bdaf3111b59868b01b25d354ba5a73a",
- "size": 293739035,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v46-to-v47/Pixellx-Pro-v46-to-v47.patch",
- "patchSha256": "1f6909fb7186d591375df36249e2a56dc8ebd2c303b298660514b7f6ab54bf91",
- "patchSize": 4760131,
- "baseSha256": "b92f0cf4e9c25bd62bfebf5994b7fbaee0379484edb9ebfcb46f4d55ed4fbfff"
+ "message": "Pixellx Pro v48: puro app nil Ocean colour, upore animated Pixellx Pro lekha",
+ "sha256": "0b12f326d45adb2a1bd6badb8ab3fdf2f43e3c9f817f3d2b188a9bf7312e242a",
+ "size": 294013525,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v47-to-v48/Pixellx-Pro-v47-to-v48.patch",
+ "patchSha256": "b05e30f93e49239d6c329aadb77e4de1c20dc4c53e8e5982750d5edf0e6035cb",
+ "patchSize": 1868275,
+ "baseSha256": "7b2e9ec5de819019f1f17e540270a1195bdaf3111b59868b01b25d354ba5a73a"
 }
