@@ -1,13 +1,13 @@
 {
- "version": 48,
- "versionCode": 48,
- "versionName": "1.9.15",
- "url": "https://drive.usercontent.google.com/download?id=1MFVRQYHnwk5gXN-Vfkjv1nHSIfIYoekF&export=download&confirm=t",
- "message": "Pixellx Pro v43: app khulle Modified By Foysal abar ashbe",
- "sha256": "2ab0b73c04ed96de15488c6bb577cc26d234e4f7f4991b0f1f1783b17241d33d",
- "size": 293086645,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v42-to-v43/Pixellx-Pro-v42-to-v43.patch",
- "patchSha256": "68694a2cdb1822d975a85d0cad0cb96c7b73fbc3272ef5abfff6a2d9dddfa1c3",
- "patchSize": 732045,
- "baseSha256": "64949c05d3a410d8167a8bc4a17fb17b936854a260ff2c294b3044f6f0ea1eba"
+ "version": 49,
+ "versionCode": 49,
+ "versionName": "1.9.16",
+ "url": "https://drive.usercontent.google.com/download?id=1jg76aEEySzU1v2tRrbVE1DzwsvIlU858&export=download&confirm=t",
+ "message": "Pixellx Pro v44: mul app er baki 21 text style bosano hoyeche",
+ "sha256": "1cf62a7404a94cf841359625f5fdb9d2040635ce3974ee30838f4b539125eb4b",
+ "size": 293697956,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v43-to-v44/Pixellx-Pro-v43-to-v44.patch",
+ "patchSha256": "a4b489d250cafb9a6c9d22fa0d9859fcc6ce706747025c398dac402e1b1d0c1d",
+ "patchSize": 906252,
+ "baseSha256": "2ab0b73c04ed96de15488c6bb577cc26d234e4f7f4991b0f1f1783b17241d33d"
 }
