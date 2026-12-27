@@ -1,13 +1,13 @@
 {
- "version": 59,
- "versionCode": 59,
- "versionName": "1.9.26",
+ "version": 60,
+ "versionCode": 60,
+ "versionName": "1.9.27",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v54: font dialog preview thik, default lekhar font",
- "sha256": "5a1f6bf55e73d83daf4b3fa98efda40fafa6039554b30274ed477c6c5bd04424",
- "size": 294042197,
- "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v52-to-v54/Pixellx-Pro-v52-to-v54.patch",
- "patchSha256": "d00526befd1248f74653e766ea8b8676eeb89143c8bc0e54666efb2ab3273d1e",
- "patchSize": 3908951,
+ "message": "Pixellx Pro v55: Ready PNG alada tab",
+ "sha256": "ca7e0be2f84a598470b29f222e975ac1449bdb27a4e5eec99428c9916710d2f1",
+ "size": 294433021,
+ "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v52-to-v55/Pixellx-Pro-v52-to-v55.patch",
+ "patchSha256": "2220732a63a20a8a1ddcec80db2146e4df4e636331f6654307fc2640008a1fe5",
+ "patchSize": 3912100,
  "baseSha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617"
 }
