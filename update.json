@@ -1,13 +1,13 @@
 {
- "version": 63,
- "versionCode": 63,
- "versionName": "1.9.30",
+ "version": 64,
+ "versionCode": 64,
+ "versionName": "1.9.31",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v58: ONLINE IMPORT fix, Welcome English, update popup fix",
- "sha256": "42f7f48586a53c90adf2bd383cb4902ca9aa80dd26b2bfe33a313871c6ca4d54",
- "size": 294437117,
- "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v55-to-v58/Pixellx-Pro-v55-to-v58.patch",
- "patchSha256": "b2865c92d8b238bd0b7e0cff54101f13c7757c81cb4a4024490282387e69af40",
- "patchSize": 593032,
- "baseSha256": "ca7e0be2f84a598470b29f222e975ac1449bdb27a4e5eec99428c9916710d2f1"
+ "message": "Pixellx Pro v59: Theme (10) + Font menu",
+ "sha256": "3ebdccdeaa4944c23e1d9bcac1c237602727d652fe978aa8bd724aabccf621a4",
+ "size": 294888161,
+ "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v58-to-v59/Pixellx-Pro-v58-to-v59.patch",
+ "patchSha256": "5bfaf93148843bbbf9654e0ed6a88287c5c9f1f13349db48fc0275fd527137f9",
+ "patchSize": 4345306,
+ "baseSha256": "42f7f48586a53c90adf2bd383cb4902ca9aa80dd26b2bfe33a313871c6ca4d54"
 }
