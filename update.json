@@ -1,13 +1,13 @@
 {
- "version": 51,
- "versionCode": 51,
- "versionName": "1.9.18",
+ "version": 52,
+ "versionCode": 52,
+ "versionName": "1.9.19",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v46: size preset rong bodle, canvas kalo, notun logo, my projects font, feedback email",
- "sha256": "b92f0cf4e9c25bd62bfebf5994b7fbaee0379484edb9ebfcb46f4d55ed4fbfff",
- "size": 293929013,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v45-to-v46/Pixellx-Pro-v45-to-v46.patch",
- "patchSha256": "0aac4bf85d967a2356f5fb5d548cbb61a218bac9bb89ccdd7692d16e81592398",
- "patchSize": 5182483,
- "baseSha256": "23939b2ea821f8c402f1af19d5384d0d24b261051980e1062601a0b6b5aa715a"
+ "message": "Pixellx Pro v47: purono PLP lal X fix, ager size preset sorano, upore notun logo design",
+ "sha256": "7b2e9ec5de819019f1f17e540270a1195bdaf3111b59868b01b25d354ba5a73a",
+ "size": 293739035,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v46-to-v47/Pixellx-Pro-v46-to-v47.patch",
+ "patchSha256": "1f6909fb7186d591375df36249e2a56dc8ebd2c303b298660514b7f6ab54bf91",
+ "patchSize": 4760131,
+ "baseSha256": "b92f0cf4e9c25bd62bfebf5994b7fbaee0379484edb9ebfcb46f4d55ed4fbfff"
 }
