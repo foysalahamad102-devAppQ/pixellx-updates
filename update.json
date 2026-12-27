@@ -1,13 +1,13 @@
 {
- "version": 65,
- "versionCode": 65,
- "versionName": "1.9.32",
+ "version": 66,
+ "versionCode": 66,
+ "versionName": "1.9.33",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v60: theme icon colour fix + Default (Ocean) theme, font Default restore",
- "sha256": "d9d1cb12218a4f5f9746a9b7222d7e6ec3533e06cebb0f4094a68aaf1e1e4400",
- "size": 294892257,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v59-to-v60/Pixellx-Pro-v59-to-v60.patch",
- "patchSha256": "94df53234dc6451402c853fdccc8ad422d4ade74245362cc62eb4829f2b876cc",
- "patchSize": 527447,
- "baseSha256": "3ebdccdeaa4944c23e1d9bcac1c237602727d652fe978aa8bd724aabccf621a4"
+ "message": "Pixellx Pro v61: quotes Bangla names + F S, beautiful quotes list, size box and font fix",
+ "sha256": "1d69ea47aec976bd700818b0dfb446ce1a4ea0603097f4b6f4a34253aa8b31e9",
+ "size": 294864552,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v60-to-v61/Pixellx-Pro-v60-to-v61.patch",
+ "patchSha256": "f326ce26594af41f60b570dbe0f0a33dc84c4c14c10851850110204708b45f08",
+ "patchSize": 3952948,
+ "baseSha256": "d9d1cb12218a4f5f9746a9b7222d7e6ec3533e06cebb0f4094a68aaf1e1e4400"
 }
