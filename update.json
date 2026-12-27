@@ -1,13 +1,13 @@
 {
- "version": 55,
- "versionCode": 55,
- "versionName": "1.9.22",
+ "version": 56,
+ "versionCode": 56,
+ "versionName": "1.9.23",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v50: dialog lekha sada, My Projects search keyboard",
- "sha256": "1fcfb026d1ddf0eb5c051869c9c8a020bfac85da4c121c7519d5acbb030801be",
+ "message": "Pixellx Pro v51: uporer lekha pura bosbe, dui pashe katbe na",
+ "sha256": "7949ec3822e3393bd0d4c6bb59e0a3a1a192bdc0333d1276944b0e9627c260c4",
  "size": 294038101,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v49-to-v50/Pixellx-Pro-v49-to-v50.patch",
- "patchSha256": "3efa55664d4b35d6e7e5b7c608cdee5f39ff63c9459fdfbf5ed11a0b9f679bef",
- "patchSize": 704121,
- "baseSha256": "52d92a18732c96cd28c553691e4acc8f8f1d28ef0cf28bfee80ca8ed349254c6"
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v50-to-v51/Pixellx-Pro-v50-to-v51.patch",
+ "patchSha256": "152bb1c48e0ca4e1a9cc8535f666fb04f9d7b4e4f208e2314485253a97d9afa5",
+ "patchSize": 521584,
+ "baseSha256": "1fcfb026d1ddf0eb5c051869c9c8a020bfac85da4c121c7519d5acbb030801be"
 }
