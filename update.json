@@ -1,13 +1,13 @@
 {
- "version": 53,
- "versionCode": 53,
- "versionName": "1.9.20",
+ "version": 54,
+ "versionCode": 54,
+ "versionName": "1.9.21",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v48: puro app nil Ocean colour, upore animated Pixellx Pro lekha",
- "sha256": "0b12f326d45adb2a1bd6badb8ab3fdf2f43e3c9f817f3d2b188a9bf7312e242a",
- "size": 294013525,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v47-to-v48/Pixellx-Pro-v47-to-v48.patch",
- "patchSha256": "b05e30f93e49239d6c329aadb77e4de1c20dc4c53e8e5982750d5edf0e6035cb",
- "patchSize": 1868275,
- "baseSha256": "7b2e9ec5de819019f1f17e540270a1195bdaf3111b59868b01b25d354ba5a73a"
+ "message": "Pixellx Pro v49: size card ar niche icon nil Ocean, upore lekha sposhto khodai display",
+ "sha256": "1208fb6a7fa26fa265457aa99a8c27b9a036201e77d7eb709f2c439e880c49dd",
+ "size": 294038101,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v48-to-v49/Pixellx-Pro-v48-to-v49.patch",
+ "patchSha256": "2c2fff77e3c68e22b3afc37317da953ce27e9da61d69c7bf4673fb37e1d3469d",
+ "patchSize": 677836,
+ "baseSha256": "0b12f326d45adb2a1bd6badb8ab3fdf2f43e3c9f817f3d2b188a9bf7312e242a"
 }
