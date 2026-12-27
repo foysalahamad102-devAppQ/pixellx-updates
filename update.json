@@ -1,13 +1,13 @@
 {
- "version": 47,
- "versionCode": 47,
- "versionName": "1.9.14",
- "url": "https://drive.usercontent.google.com/download?id=1f5njKVnqoDKRtqBkkJAljnyeQJPV_JTg&export=download&confirm=t",
- "message": "Pixellx Pro v42: sticker tab-e asol sticker, lekhar design typography-te",
- "sha256": "64949c05d3a410d8167a8bc4a17fb17b936854a260ff2c294b3044f6f0ea1eba",
- "size": 293086647,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v41-to-v42/Pixellx-Pro-v41-to-v42.patch",
- "patchSha256": "07321b3a58b91b36db709bfee95d27360712d72f65c24216aa821dc9e857377a",
- "patchSize": 32964069,
- "baseSha256": "85184b6426cb13c9e6834e27144162dabf4dafa64112af9be0ff69c46e8f7d53"
+ "version": 48,
+ "versionCode": 48,
+ "versionName": "1.9.15",
+ "url": "https://drive.usercontent.google.com/download?id=1MFVRQYHnwk5gXN-Vfkjv1nHSIfIYoekF&export=download&confirm=t",
+ "message": "Pixellx Pro v43: app khulle Modified By Foysal abar ashbe",
+ "sha256": "2ab0b73c04ed96de15488c6bb577cc26d234e4f7f4991b0f1f1783b17241d33d",
+ "size": 293086645,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v42-to-v43/Pixellx-Pro-v42-to-v43.patch",
+ "patchSha256": "68694a2cdb1822d975a85d0cad0cb96c7b73fbc3272ef5abfff6a2d9dddfa1c3",
+ "patchSize": 732045,
+ "baseSha256": "64949c05d3a410d8167a8bc4a17fb17b936854a260ff2c294b3044f6f0ea1eba"
 }
