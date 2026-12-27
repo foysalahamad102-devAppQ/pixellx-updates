@@ -6,7 +6,7 @@
  "message": "Pixellx Pro v59: Theme (10) + Font menu",
  "sha256": "3ebdccdeaa4944c23e1d9bcac1c237602727d652fe978aa8bd724aabccf621a4",
  "size": 294888161,
- "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v57-to-v59/Pixellx-Pro-v57-to-v59.patch",
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v57-to-v59/Pixellx-Pro-v57-to-v59.patch",
  "patchSha256": "58398cbfc28035733481f82b3cbf42adccca239fdc9b205fba68b0db4c9290a4",
  "patchSize": 4360054,
  "baseSha256": "7450ba8ae50e13870716324232626645e02207d7a467dbae15eebb89fabb362f"
