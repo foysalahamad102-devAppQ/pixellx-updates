@@ -1,13 +1,13 @@
 {
- "version": 49,
- "versionCode": 49,
- "versionName": "1.9.16",
- "url": "https://drive.usercontent.google.com/download?id=1jg76aEEySzU1v2tRrbVE1DzwsvIlU858&export=download&confirm=t",
- "message": "Pixellx Pro v44: mul app er baki 21 text style bosano hoyeche",
- "sha256": "1cf62a7404a94cf841359625f5fdb9d2040635ce3974ee30838f4b539125eb4b",
- "size": 293697956,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v43-to-v44/Pixellx-Pro-v43-to-v44.patch",
- "patchSha256": "a4b489d250cafb9a6c9d22fa0d9859fcc6ce706747025c398dac402e1b1d0c1d",
- "patchSize": 906252,
- "baseSha256": "2ab0b73c04ed96de15488c6bb577cc26d234e4f7f4991b0f1f1783b17241d33d"
+ "version": 50,
+ "versionCode": 50,
+ "versionName": "1.9.17",
+ "url": "https://drive.usercontent.google.com/download?id=1PEPjw21mPDvmZjq9B_LvVrR4VUTDk8JN&export=download&confirm=t",
+ "message": "Pixellx Pro v45: mul app er noise/stripe effect bosano hoyeche",
+ "sha256": "23939b2ea821f8c402f1af19d5384d0d24b261051980e1062601a0b6b5aa715a",
+ "size": 293988913,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v44-to-v45/Pixellx-Pro-v44-to-v45.patch",
+ "patchSha256": "d2960df6efc2040bc750e214704c4434eabca4228f11506b520731ffad8d6188",
+ "patchSize": 752578,
+ "baseSha256": "1cf62a7404a94cf841359625f5fdb9d2040635ce3974ee30838f4b539125eb4b"
 }
