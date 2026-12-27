@@ -3,11 +3,11 @@
  "versionCode": 54,
  "versionName": "1.9.21",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v49: size card ar niche icon nil Ocean, upore lekha sposhto khodai display",
- "sha256": "1208fb6a7fa26fa265457aa99a8c27b9a036201e77d7eb709f2c439e880c49dd",
+ "message": "Pixellx Pro v49: size card ar niche icon nil Ocean, upore okkhor-bhanga nil-rupali lekha",
+ "sha256": "52d92a18732c96cd28c553691e4acc8f8f1d28ef0cf28bfee80ca8ed349254c6",
  "size": 294038101,
  "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v48-to-v49/Pixellx-Pro-v48-to-v49.patch",
- "patchSha256": "2c2fff77e3c68e22b3afc37317da953ce27e9da61d69c7bf4673fb37e1d3469d",
- "patchSize": 677836,
+ "patchSha256": "3dcf204c62630fc1351794a0021201ff1d96e5cbbd17386690d19b849507a55e",
+ "patchSize": 677856,
  "baseSha256": "0b12f326d45adb2a1bd6badb8ab3fdf2f43e3c9f817f3d2b188a9bf7312e242a"
 }
