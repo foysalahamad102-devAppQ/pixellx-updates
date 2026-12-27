@@ -6,8 +6,8 @@
  "message": "Pixellx Pro v54: font dialog preview thik, default lekhar font",
  "sha256": "5a1f6bf55e73d83daf4b3fa98efda40fafa6039554b30274ed477c6c5bd04424",
  "size": 294042197,
- "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v53-to-v54/Pixellx-Pro-v53-to-v54.patch",
- "patchSha256": "bb73335ca8c418a2b1c2d071a65ff6b0e788965bfda9b71b74f7c85135bfe6fa",
- "patchSize": 3894338,
- "baseSha256": "6459fe56e534be7eeaf2a41292797f2cca72656442ee548c3114ae0ecd1daa13"
+ "patchUrl": "https://pixellx-server.onrender.com/api/app/patch/patch-v52-to-v54/Pixellx-Pro-v52-to-v54.patch",
+ "patchSha256": "d00526befd1248f74653e766ea8b8676eeb89143c8bc0e54666efb2ab3273d1e",
+ "patchSize": 3908951,
+ "baseSha256": "aafae5074a5cc504a2ab0ecc68898f45adaec601f602913df6a90ba344528617"
 }
