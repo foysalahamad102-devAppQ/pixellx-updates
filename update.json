@@ -1,13 +1,13 @@
 {
- "version": 64,
- "versionCode": 64,
- "versionName": "1.9.31",
+ "version": 65,
+ "versionCode": 65,
+ "versionName": "1.9.32",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v59: Theme (10) + Font menu",
- "sha256": "3ebdccdeaa4944c23e1d9bcac1c237602727d652fe978aa8bd724aabccf621a4",
- "size": 294888161,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v57-to-v59/Pixellx-Pro-v57-to-v59.patch",
- "patchSha256": "58398cbfc28035733481f82b3cbf42adccca239fdc9b205fba68b0db4c9290a4",
- "patchSize": 4360054,
- "baseSha256": "7450ba8ae50e13870716324232626645e02207d7a467dbae15eebb89fabb362f"
+ "message": "Pixellx Pro v60: theme icon colour fix + Default (Ocean) theme, font Default restore",
+ "sha256": "d9d1cb12218a4f5f9746a9b7222d7e6ec3533e06cebb0f4094a68aaf1e1e4400",
+ "size": 294892257,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v59-to-v60/Pixellx-Pro-v59-to-v60.patch",
+ "patchSha256": "94df53234dc6451402c853fdccc8ad422d4ade74245362cc62eb4829f2b876cc",
+ "patchSize": 527447,
+ "baseSha256": "3ebdccdeaa4944c23e1d9bcac1c237602727d652fe978aa8bd724aabccf621a4"
 }
