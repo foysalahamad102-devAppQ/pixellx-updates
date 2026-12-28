@@ -1,13 +1,13 @@
 {
- "version": 88,
- "versionCode": 88,
- "versionName": "1.9.55",
+ "version": 89,
+ "versionCode": 89,
+ "versionName": "1.9.56",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v83: cleaner Remove BG edges, stray pieces removed, cutout kept after refresh, online import lighter",
- "sha256": "fb4bf17830f54ab3b892ad57a5667748bd1f98034bf43b45db7fd60cd6769bb3",
- "size": 285367137,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v82-to-v83/Pixellx-Pro-v82-to-v83.patch",
- "patchSha256": "75f206618a5a6511ad29b8ba570c92e7ede245ca0733943a4fa1c129a8faa7f1",
- "patchSize": 579916,
- "baseSha256": "aa496d70e57ba27be561d4ca0d7ea6b466d9b75ce158d3e992654a18062bcc39"
+ "message": "Pixellx Pro v84: THEME and FONT menu text now matches the other menu items",
+ "sha256": "6589678818e9cbb2bfc51235af0e4a641f9489ee7f56b441670830ac7a9faf04",
+ "size": 285367316,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v83-to-v84/Pixellx-Pro-v83-to-v84.patch",
+ "patchSha256": "92f661cfb19ce281d55a6727fd539953d91469bfbf0951e20b3ab4549f75a44d",
+ "patchSize": 535900,
+ "baseSha256": "fb4bf17830f54ab3b892ad57a5667748bd1f98034bf43b45db7fd60cd6769bb3"
 }
