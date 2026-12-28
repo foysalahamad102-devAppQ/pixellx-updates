@@ -1,13 +1,13 @@
 {
- "version": 83,
- "versionCode": 83,
- "versionName": "1.9.50",
+ "version": 84,
+ "versionCode": 84,
+ "versionName": "1.9.51",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v78: Remove BG engine removed, app fixed",
- "sha256": "9653ba338ce2cff0aafd04407ce4412ff9105d5973a985acbc2d1b681279a1fb",
- "size": 248005215,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v77-to-v78/Pixellx-Pro-v77-to-v78.patch",
- "patchSha256": "749f572f6b855a6b648aa11fb093a09a6d0539b1ee9dd8a3e96f54a60fe44180",
- "patchSize": 527221,
- "baseSha256": "0a1af0aa34af87221415bb8f6b85f24cca92ce8b019ed508981f06633a800124"
+ "message": "Pixellx Pro v79: simple in-app Remove Background (MODNet), no download",
+ "sha256": "bf1f1bd833c01b3bfc072b4ae0d25e839d5bf820befa6e80cecd5fd63f3ca4ec",
+ "size": 285368002,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v78-to-v79/Pixellx-Pro-v78-to-v79.patch",
+ "patchSha256": "02ff9436d6130ae7ebfd4080f0413dbc2a5267e75f437a6935034f73ce1fe7b7",
+ "patchSize": 31706877,
+ "baseSha256": "9653ba338ce2cff0aafd04407ce4412ff9105d5973a985acbc2d1b681279a1fb"
 }
