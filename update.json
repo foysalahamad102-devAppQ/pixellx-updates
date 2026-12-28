@@ -1,13 +1,13 @@
 {
- "version": 86,
- "versionCode": 86,
- "versionName": "1.9.53",
+ "version": 87,
+ "versionCode": 87,
+ "versionName": "1.9.54",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v81: Remove BG clear edge, no white halo, forehead solid",
- "sha256": "d8dfbbb5ded109127d5177cb6eab5f285c58564c196a5dc7829585085eb58913",
- "size": 285367784,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v80-to-v81/Pixellx-Pro-v80-to-v81.patch",
- "patchSha256": "64b9a9e2da9439a44b8356e3732145f926728c574b95d2d549dac6a575cf87aa",
- "patchSize": 565198,
- "baseSha256": "31ee6113818638ba117431f79ff610b393b54de8da34dc145d10afd88cfbb9ab"
+ "message": "Pixellx Pro v82: Remove BG cutout stays after save and redraw, PNG export",
+ "sha256": "aa496d70e57ba27be561d4ca0d7ea6b466d9b75ce158d3e992654a18062bcc39",
+ "size": 285367477,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v81-to-v82/Pixellx-Pro-v81-to-v82.patch",
+ "patchSha256": "66e0945f69e023168d7f2de9b1fd78e341cbca684292d88c795db5f1b2238186",
+ "patchSize": 565555,
+ "baseSha256": "d8dfbbb5ded109127d5177cb6eab5f285c58564c196a5dc7829585085eb58913"
 }
