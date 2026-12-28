@@ -1,13 +1,13 @@
 {
- "version": 76,
- "versionCode": 76,
- "versionName": "1.9.43",
+ "version": 77,
+ "versionCode": 77,
+ "versionName": "1.9.44",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v71: Remove BG square 768 fix, group photo all people stay",
- "sha256": "de1837786199954a55e8f070af3861bfff438b62ca775fbf1bce33abafeea55f",
- "size": 284460790,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v70-to-v71/Pixellx-Pro-v70-to-v71.patch",
- "patchSha256": "1d8f2be599d109996841eb1dcec9c8de83b42f8290233c8bf84aa94a0d0fe479",
- "patchSize": 543489,
- "baseSha256": "0ec107efa2826cb385e6077f0076c0ed5cf095acdec37fa717281162e792135a"
+ "message": "Pixellx Pro v72: Remove BG fallback fix, cut must succeed",
+ "sha256": "0e0ce868ce2557855e706d2c250ad7abbca09ec22b564bda0e3ecf815f92ec94",
+ "size": 284460018,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v71-to-v72/Pixellx-Pro-v71-to-v72.patch",
+ "patchSha256": "f1fa9fd4d37e6eac550ddd565c2d2e9b7a29f00ccf271a73cb8b22cb07cd8488",
+ "patchSize": 544260,
+ "baseSha256": "de1837786199954a55e8f070af3861bfff438b62ca775fbf1bce33abafeea55f"
 }
