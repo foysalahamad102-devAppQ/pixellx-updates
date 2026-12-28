@@ -1,13 +1,13 @@
 {
- "version": 84,
- "versionCode": 84,
- "versionName": "1.9.51",
+ "version": 85,
+ "versionCode": 85,
+ "versionName": "1.9.52",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v79: simple in-app Remove Background (MODNet), no download",
- "sha256": "bf1f1bd833c01b3bfc072b4ae0d25e839d5bf820befa6e80cecd5fd63f3ca4ec",
- "size": 285368002,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v78-to-v79/Pixellx-Pro-v78-to-v79.patch",
- "patchSha256": "02ff9436d6130ae7ebfd4080f0413dbc2a5267e75f437a6935034f73ce1fe7b7",
- "patchSize": 31706877,
- "baseSha256": "9653ba338ce2cff0aafd04407ce4412ff9105d5973a985acbc2d1b681279a1fb"
+ "message": "Pixellx Pro v80: Remove BG dialog text fixed, forehead alpha fixed",
+ "sha256": "31ee6113818638ba117431f79ff610b393b54de8da34dc145d10afd88cfbb9ab",
+ "size": 285368057,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v79-to-v80/Pixellx-Pro-v79-to-v80.patch",
+ "patchSha256": "b15eecb77a66fd389f264f614045bf3af20a7f97c3486049af62d7432fcd07d0",
+ "patchSize": 569244,
+ "baseSha256": "bf1f1bd833c01b3bfc072b4ae0d25e839d5bf820befa6e80cecd5fd63f3ca4ec"
 }
