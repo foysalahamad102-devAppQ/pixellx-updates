@@ -1,13 +1,13 @@
 {
- "version": 81,
- "versionCode": 81,
- "versionName": "1.9.48",
+ "version": 82,
+ "versionCode": 82,
+ "versionName": "1.9.49",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v76: model download redirect/range fix",
- "sha256": "e28919a89a703e217e3fe1c8365eb00c54bb2772eb9610f6f7aa2aef39f52c18",
- "size": 284529692,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v75-to-v76/Pixellx-Pro-v75-to-v76.patch",
- "patchSha256": "96ac73f82cc3956f49e7df15e1dc9ee35fc9c6742a30f9d63ab6e0219c2e62a6",
- "patchSize": 613962,
- "baseSha256": "f1c88981fecb82835200f84711e41e53f6691e70b53b537404d009b6c14adaba"
+ "message": "Pixellx Pro v77: crash fix",
+ "sha256": "0a1af0aa34af87221415bb8f6b85f24cca92ce8b019ed508981f06633a800124",
+ "size": 284529691,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v76-to-v77/Pixellx-Pro-v76-to-v77.patch",
+ "patchSha256": "360bfd85ccabbaf14ad804bf3a00a3de9fad1532be451ab5f8091c6b836b7130",
+ "patchSize": 613948,
+ "baseSha256": "e28919a89a703e217e3fe1c8365eb00c54bb2772eb9610f6f7aa2aef39f52c18"
 }
