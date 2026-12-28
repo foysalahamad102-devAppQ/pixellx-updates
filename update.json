@@ -1,13 +1,13 @@
 {
- "version": 74,
- "versionCode": 74,
- "versionName": "1.9.41",
+ "version": 75,
+ "versionCode": 75,
+ "versionName": "1.9.42",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v69: group photo Remove BG fix, all people stay",
- "sha256": "998fa9d8d885be5a0b851c08dd7222d0ef84aebe876360fdb1d0e8546c244cf6",
- "size": 284527172,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v68-to-v69/Pixellx-Pro-v68-to-v69.patch",
- "patchSha256": "5a98ea42c209678cd297b6a74d3a8c0814243425f8095cb7b67d001824393022",
- "patchSize": 608080,
- "baseSha256": "197cc93e3687d8ed5a8d4b25198f9584a51a7ebb4d9b3cc0dfa2216ebc266cdc"
+ "message": "Pixellx Pro v70: group photo Remove BG fix, all people stay",
+ "sha256": "0ec107efa2826cb385e6077f0076c0ed5cf095acdec37fa717281162e792135a",
+ "size": 284460847,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v69-to-v70/Pixellx-Pro-v69-to-v70.patch",
+ "patchSha256": "6463c1f7f1a51f8097031f68a80a1f58d69035939d9906bc8d5102ace0174190",
+ "patchSize": 543407,
+ "baseSha256": "998fa9d8d885be5a0b851c08dd7222d0ef84aebe876360fdb1d0e8546c244cf6"
 }
