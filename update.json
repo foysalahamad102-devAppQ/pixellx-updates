@@ -1,13 +1,13 @@
 {
- "version": 82,
- "versionCode": 82,
- "versionName": "1.9.49",
+ "version": 83,
+ "versionCode": 83,
+ "versionName": "1.9.50",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v77: crash fix",
- "sha256": "0a1af0aa34af87221415bb8f6b85f24cca92ce8b019ed508981f06633a800124",
- "size": 284529691,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v76-to-v77/Pixellx-Pro-v76-to-v77.patch",
- "patchSha256": "360bfd85ccabbaf14ad804bf3a00a3de9fad1532be451ab5f8091c6b836b7130",
- "patchSize": 613948,
- "baseSha256": "e28919a89a703e217e3fe1c8365eb00c54bb2772eb9610f6f7aa2aef39f52c18"
+ "message": "Pixellx Pro v78: Remove BG engine removed, app fixed",
+ "sha256": "9653ba338ce2cff0aafd04407ce4412ff9105d5973a985acbc2d1b681279a1fb",
+ "size": 248005215,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v77-to-v78/Pixellx-Pro-v77-to-v78.patch",
+ "patchSha256": "749f572f6b855a6b648aa11fb093a09a6d0539b1ee9dd8a3e96f54a60fe44180",
+ "patchSize": 527221,
+ "baseSha256": "0a1af0aa34af87221415bb8f6b85f24cca92ce8b019ed508981f06633a800124"
 }
