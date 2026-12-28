@@ -1,13 +1,13 @@
 {
- "version": 69,
- "versionCode": 69,
- "versionName": "1.9.36",
+ "version": 70,
+ "versionCode": 70,
+ "versionName": "1.9.37",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v64: Remove BG loading dialog normal size, faster cutting",
- "sha256": "46c5401857868a13569bc15b0dbbcaba9e2f5ca25ef5bf09ecf267e808bf55b2",
- "size": 331413196,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v63-to-v64/Pixellx-Pro-v63-to-v64.patch",
- "patchSha256": "7dead08471b73e76de8e47f13b0a035b39d748fc70d9394fcbb7dd4b276a9bad",
- "patchSize": 642530,
- "baseSha256": "784365ddfce42a371c438548e05d59713b8aa9f895a362ca04904ed7ca6c08be"
+ "message": "Pixellx Pro v65: Remove BG loading stuck after 100% fixed, stage text, faster cutting",
+ "sha256": "0f798ec0d36f93f25efa965de9af000a3ef0b621707bdccbc4a5ee53a783a8a6",
+ "size": 331410305,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v64-to-v65/Pixellx-Pro-v64-to-v65.patch",
+ "patchSha256": "7d4f5f9ca9f91a5a80017bea68bb3b2a2fac637254efc5f2019c6f09317b73a1",
+ "patchSize": 599159,
+ "baseSha256": "46c5401857868a13569bc15b0dbbcaba9e2f5ca25ef5bf09ecf267e808bf55b2"
 }
