@@ -1,13 +1,13 @@
 {
- "version": 71,
- "versionCode": 71,
- "versionName": "1.9.38",
+ "version": 72,
+ "versionCode": 72,
+ "versionName": "1.9.39",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v66: Remove BG faster model, same quality (first use downloads new model)",
- "sha256": "a50d1a82ed86f95138025a46be906f0f1a12f39580491990d7c531f709a6015b",
- "size": 331409875,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v65-to-v66/Pixellx-Pro-v65-to-v66.patch",
- "patchSha256": "dfc6a24d32d872fcf91d9a7f8222e4ea435af4f2d9327c8f879a15539706cab2",
- "patchSize": 599603,
- "baseSha256": "0f798ec0d36f93f25efa965de9af000a3ef0b621707bdccbc4a5ee53a783a8a6"
+ "message": "Pixellx Pro v67: Remove BG model downloads once and is remembered",
+ "sha256": "3db17df4d64f02cb289fa397e5477b354744c2d353343541be0a49621ca7bcf8",
+ "size": 331419825,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v66-to-v67/Pixellx-Pro-v66-to-v67.patch",
+ "patchSha256": "8885b9ef85df566421c0b31c5b8c6377965e987b7ba8bd28b8363ea3bc498dd4",
+ "patchSize": 605854,
+ "baseSha256": "a50d1a82ed86f95138025a46be906f0f1a12f39580491990d7c531f709a6015b"
 }
