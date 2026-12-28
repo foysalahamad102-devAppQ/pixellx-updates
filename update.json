@@ -1,13 +1,13 @@
 {
- "version": 72,
- "versionCode": 72,
- "versionName": "1.9.39",
+ "version": 73,
+ "versionCode": 73,
+ "versionName": "1.9.40",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v67: Remove BG model downloads once and is remembered",
- "sha256": "3db17df4d64f02cb289fa397e5477b354744c2d353343541be0a49621ca7bcf8",
- "size": 331419825,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v66-to-v67/Pixellx-Pro-v66-to-v67.patch",
- "patchSha256": "8885b9ef85df566421c0b31c5b8c6377965e987b7ba8bd28b8363ea3bc498dd4",
- "patchSize": 605854,
- "baseSha256": "a50d1a82ed86f95138025a46be906f0f1a12f39580491990d7c531f709a6015b"
+ "message": "Pixellx Pro v68: Remove BG fix, white edge fix, new animation, old engine removed, app 47 MB smaller",
+ "sha256": "197cc93e3687d8ed5a8d4b25198f9584a51a7ebb4d9b3cc0dfa2216ebc266cdc",
+ "size": 284527556,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v67-to-v68/Pixellx-Pro-v67-to-v68.patch",
+ "patchSha256": "cff17dbf2a59e214cf233d9073a2a87429b852803ab17b245c315596dcbe1565",
+ "patchSize": 615813,
+ "baseSha256": "3db17df4d64f02cb289fa397e5477b354744c2d353343541be0a49621ca7bcf8"
 }
