@@ -1,13 +1,13 @@
 {
- "version": 87,
- "versionCode": 87,
- "versionName": "1.9.54",
+ "version": 88,
+ "versionCode": 88,
+ "versionName": "1.9.55",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v82: Remove BG cutout stays after save and redraw, PNG export",
- "sha256": "aa496d70e57ba27be561d4ca0d7ea6b466d9b75ce158d3e992654a18062bcc39",
- "size": 285367477,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v81-to-v82/Pixellx-Pro-v81-to-v82.patch",
- "patchSha256": "66e0945f69e023168d7f2de9b1fd78e341cbca684292d88c795db5f1b2238186",
- "patchSize": 565555,
- "baseSha256": "d8dfbbb5ded109127d5177cb6eab5f285c58564c196a5dc7829585085eb58913"
+ "message": "Pixellx Pro v83: cleaner Remove BG edges, stray pieces removed, cutout kept after refresh, online import lighter",
+ "sha256": "fb4bf17830f54ab3b892ad57a5667748bd1f98034bf43b45db7fd60cd6769bb3",
+ "size": 285367137,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v82-to-v83/Pixellx-Pro-v82-to-v83.patch",
+ "patchSha256": "75f206618a5a6511ad29b8ba570c92e7ede245ca0733943a4fa1c129a8faa7f1",
+ "patchSize": 579916,
+ "baseSha256": "aa496d70e57ba27be561d4ca0d7ea6b466d9b75ce158d3e992654a18062bcc39"
 }
