@@ -1,13 +1,13 @@
 {
- "version": 67,
- "versionCode": 67,
- "versionName": "1.9.34",
+ "version": 68,
+ "versionCode": 68,
+ "versionName": "1.9.35",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v62: CapCut-level AI Remove BG (BiRefNet), one tap, smooth loading",
- "sha256": "5785c1d920a7e93ca06e6763a1e56e73dbda569d5516a6fb4b1177be077f1b66",
+ "message": "Pixellx Pro v63: Remove BG loading dialog with %, model download resume, faster cutting",
+ "sha256": "784365ddfce42a371c438548e05d59713b8aa9f895a362ca04904ed7ca6c08be",
  "size": 331376596,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v61-to-v62/Pixellx-Pro-v61-to-v62.patch",
- "patchSha256": "a17b599de947fdca9ac3b3a6f823fa10df430c36f7ffd7e853e69b42e80e3c02",
- "patchSize": 14384741,
- "baseSha256": "1d69ea47aec976bd700818b0dfb446ce1a4ea0603097f4b6f4a34253aa8b31e9"
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v62-to-v63/Pixellx-Pro-v62-to-v63.patch",
+ "patchSha256": "5a347c0476ec0a1648428589905f3d4127b4bd5cb84220bf80ba7bfb3f2326da",
+ "patchSize": 635386,
+ "baseSha256": "5785c1d920a7e93ca06e6763a1e56e73dbda569d5516a6fb4b1177be077f1b66"
 }
