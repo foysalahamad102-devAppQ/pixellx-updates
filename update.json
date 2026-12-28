@@ -1,13 +1,13 @@
 {
- "version": 78,
- "versionCode": 78,
- "versionName": "1.9.45",
+ "version": 79,
+ "versionCode": 79,
+ "versionName": "1.9.46",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v73: Remove BG engine restored, cut fix",
- "sha256": "9dd039ff592761a3867a007c060294a716387c5bfaaf067a0b8d8bd3d0c2d659",
- "size": 284525394,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v72-to-v73/Pixellx-Pro-v72-to-v73.patch",
- "patchSha256": "9a288fe9247f244b981beabba180994f6e714bdb8f2fedc459b3cfe343767d6d",
- "patchSize": 609869,
- "baseSha256": "0e0ce868ce2557855e706d2c250ad7abbca09ec22b564bda0e3ecf815f92ec94"
+ "message": "Pixellx Pro v74: model download chunked fix",
+ "sha256": "9fe3f15f50695cbcc5c75866e6a66ce1b4b7706a3816e4412286569e1da08a29",
+ "size": 284525914,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v73-to-v74/Pixellx-Pro-v73-to-v74.patch",
+ "patchSha256": "bdb9895fcdbffe110b78f3565e50306176ed28eeda398dcd0b1643e689b71456",
+ "patchSize": 609276,
+ "baseSha256": "9dd039ff592761a3867a007c060294a716387c5bfaaf067a0b8d8bd3d0c2d659"
 }
