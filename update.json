@@ -1,13 +1,13 @@
 {
- "version": 85,
- "versionCode": 85,
- "versionName": "1.9.52",
+ "version": 86,
+ "versionCode": 86,
+ "versionName": "1.9.53",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v80: Remove BG dialog text fixed, forehead alpha fixed",
- "sha256": "31ee6113818638ba117431f79ff610b393b54de8da34dc145d10afd88cfbb9ab",
- "size": 285368057,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v79-to-v80/Pixellx-Pro-v79-to-v80.patch",
- "patchSha256": "b15eecb77a66fd389f264f614045bf3af20a7f97c3486049af62d7432fcd07d0",
- "patchSize": 569244,
- "baseSha256": "bf1f1bd833c01b3bfc072b4ae0d25e839d5bf820befa6e80cecd5fd63f3ca4ec"
+ "message": "Pixellx Pro v81: Remove BG clear edge, no white halo, forehead solid",
+ "sha256": "d8dfbbb5ded109127d5177cb6eab5f285c58564c196a5dc7829585085eb58913",
+ "size": 285367784,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v80-to-v81/Pixellx-Pro-v80-to-v81.patch",
+ "patchSha256": "64b9a9e2da9439a44b8356e3732145f926728c574b95d2d549dac6a575cf87aa",
+ "patchSize": 565198,
+ "baseSha256": "31ee6113818638ba117431f79ff610b393b54de8da34dc145d10afd88cfbb9ab"
 }
