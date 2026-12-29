@@ -1,13 +1,13 @@
 {
- "version": 90,
- "versionCode": 90,
- "versionName": "1.9.57",
+ "version": 91,
+ "versionCode": 91,
+ "versionName": "1.0.0",
  "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro v85: ads removed, new package com.foysal.pixellxpro, THEME/FONT menu fix",
- "sha256": "da89549e70e0f499a0dc2625c9374e7d90f25e2d857cf39e290901dfcf82ad4a",
- "size": 276139572,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v84-to-v85/Pixellx-Pro-v84-to-v85.patch",
- "patchSha256": "9440bdfe5bd0f6e69e38c062979e419b873110df1bfa9c00cdcf54e32354b76e",
- "patchSize": 2322306,
- "baseSha256": "6589678818e9cbb2bfc51235af0e4a641f9489ee7f56b441670830ac7a9faf04"
+ "message": "Pixellx Pro 1.0.0: first public version, THEME/FONT menu size fix",
+ "sha256": "a6987a9e74cd7c2419e017eac987dee62d2fdd68a25e7676b070b6d95a5eefe6",
+ "size": 276139498,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v85-to-v86/Pixellx-Pro-v85-to-v86.patch",
+ "patchSha256": "62814251a3dd8413cc7de314f7ece2dc93039c8252e51f93cd5927d2414ad7b6",
+ "patchSize": 526607,
+ "baseSha256": "da89549e70e0f499a0dc2625c9374e7d90f25e2d857cf39e290901dfcf82ad4a"
 }
