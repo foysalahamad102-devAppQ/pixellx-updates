@@ -1,13 +1,13 @@
 {
- "version": 94,
- "versionCode": 94,
- "versionName": "1.0.3",
+ "version": 95,
+ "versionCode": 95,
+ "versionName": "1.0.4",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.3: THEME/FONT/LICENCE menu font matched, REMOVE ADS menu item removed",
- "sha256": "419bc6f85b4b0dbd4db7b20902f066a22440f2d354dff9f11f628501427f8d77",
- "size": 277241197,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v88-to-v89/Pixellx-Pro-v88-to-v89.patch",
- "patchSha256": "41fc5d33a412ef50c902fe4dcc6045a8aa797b5535677532929db37e571be5fd",
- "patchSize": 1859392,
- "baseSha256": "c95dd2fd6c4f2dd3af695b77cef6ac0391f69c47f73695660ca94a460c6514ff"
+ "message": "Pixellx Pro 1.0.4: THEME/FONT/LICENCE menu font sync fix",
+ "sha256": "98f7418847db49d65576b02bc80a68371d2e1d93b063a4f953b8a6826873f00e",
+ "size": 277240302,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v89-to-v90/Pixellx-Pro-v89-to-v90.patch",
+ "patchSha256": "b663930834653986eb67baaee508a5eb423919f3487f24287ce6213356d38114",
+ "patchSize": 534130,
+ "baseSha256": "419bc6f85b4b0dbd4db7b20902f066a22440f2d354dff9f11f628501427f8d77"
 }
