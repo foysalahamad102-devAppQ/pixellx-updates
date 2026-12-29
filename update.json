@@ -1,13 +1,13 @@
 {
- "version": 92,
- "versionCode": 92,
- "versionName": "1.0.1",
+ "version": 93,
+ "versionCode": 93,
+ "versionName": "1.0.2",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.1: Google ads for free users (small banner, save-time ad), licence removes ads, menu font fix",
- "sha256": "9dd9d73953d10f0c8149792835a06b4cbe00fc20b49faa62a919996b935891eb",
- "size": 277055808,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v86-to-v87/Pixellx-Pro-v86-to-v87.patch",
- "patchSha256": "7639870513fac342d6399fb59343c8ca0bb0f11d9adb9b42f29e89c0016b8e73",
- "patchSize": 2042486,
- "baseSha256": "a6987a9e74cd7c2419e017eac987dee62d2fdd68a25e7676b070b6d95a5eefe6"
+ "message": "Pixellx Pro 1.0.2: new About Developer dialog with WhatsApp, Telegram, Facebook, YouTube buttons",
+ "sha256": "c95dd2fd6c4f2dd3af695b77cef6ac0391f69c47f73695660ca94a460c6514ff",
+ "size": 277241262,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v87-to-v88/Pixellx-Pro-v87-to-v88.patch",
+ "patchSha256": "fc70a1cf6474e422187d867575d4e2f3708fe0369f2b65474852f8bb4c592416",
+ "patchSize": 2042045,
+ "baseSha256": "9dd9d73953d10f0c8149792835a06b4cbe00fc20b49faa62a919996b935891eb"
 }
