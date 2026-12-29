@@ -1,13 +1,13 @@
 {
- "version": 93,
- "versionCode": 93,
- "versionName": "1.0.2",
+ "version": 94,
+ "versionCode": 94,
+ "versionName": "1.0.3",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.2: new About Developer dialog with WhatsApp, Telegram, Facebook, YouTube buttons",
- "sha256": "c95dd2fd6c4f2dd3af695b77cef6ac0391f69c47f73695660ca94a460c6514ff",
- "size": 277241262,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v87-to-v88/Pixellx-Pro-v87-to-v88.patch",
- "patchSha256": "fc70a1cf6474e422187d867575d4e2f3708fe0369f2b65474852f8bb4c592416",
- "patchSize": 2042045,
- "baseSha256": "9dd9d73953d10f0c8149792835a06b4cbe00fc20b49faa62a919996b935891eb"
+ "message": "Pixellx Pro 1.0.3: THEME/FONT/LICENCE menu font matched, REMOVE ADS menu item removed",
+ "sha256": "419bc6f85b4b0dbd4db7b20902f066a22440f2d354dff9f11f628501427f8d77",
+ "size": 277241197,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v88-to-v89/Pixellx-Pro-v88-to-v89.patch",
+ "patchSha256": "41fc5d33a412ef50c902fe4dcc6045a8aa797b5535677532929db37e571be5fd",
+ "patchSize": 1859392,
+ "baseSha256": "c95dd2fd6c4f2dd3af695b77cef6ac0391f69c47f73695660ca94a460c6514ff"
 }
