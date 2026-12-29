@@ -1,13 +1,13 @@
 {
- "version": 93,
- "versionCode": 93,
+ "version": 94,
+ "versionCode": 94,
  "versionName": "1.0.0",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro AdMob test: banner crash fix (missing mediation classes), licence, test ads",
- "sha256": "03a604eeb17f29832e809fd18182111aef8941f74f357108ca19bbac130ab2c6",
- "size": 277055858,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-admobtest-v92-to-v93/Pixellx-Pro-AdMobTest-v92-to-v93.patch",
- "patchSha256": "2b2754f4081a6a19a60aaae16a01f5f81e004319e25025a8160d04e6f871dd69",
- "patchSize": 1871487,
- "baseSha256": "4182377b00df997ed679e4196527d80d134d7ffe342b8aa6794bceb97780f117"
+ "message": "Pixellx Pro AdMob test: interstitial only at save, small banner in quotes/save, licence = no ads",
+ "sha256": "abe9da63621e4275775cdd7521c238adcd4ae889c83d267e0ed926f1a039e790",
+ "size": 277055772,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-admobtest-v93-to-v94/Pixellx-Pro-AdMobTest-v93-to-v94.patch",
+ "patchSha256": "ab4bea869d1a31aea1b2efe4d825a06a858319e7a7a7b9546bdf819e55e6700b",
+ "patchSize": 1871572,
+ "baseSha256": "03a604eeb17f29832e809fd18182111aef8941f74f357108ca19bbac130ab2c6"
 }

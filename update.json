@@ -1,13 +1,13 @@
 {
- "version": 91,
- "versionCode": 91,
- "versionName": "1.0.0",
- "url": "https://drive.usercontent.google.com/download?id=10NGFnfZZM183Gt1Hs1HNZc1809OP0Otq&export=download&confirm=t",
- "message": "Pixellx Pro 1.0.0: first public version, THEME/FONT menu size fix",
- "sha256": "a6987a9e74cd7c2419e017eac987dee62d2fdd68a25e7676b070b6d95a5eefe6",
- "size": 276139498,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v85-to-v86/Pixellx-Pro-v85-to-v86.patch",
- "patchSha256": "62814251a3dd8413cc7de314f7ece2dc93039c8252e51f93cd5927d2414ad7b6",
- "patchSize": 526607,
- "baseSha256": "da89549e70e0f499a0dc2625c9374e7d90f25e2d857cf39e290901dfcf82ad4a"
+ "version": 92,
+ "versionCode": 92,
+ "versionName": "1.0.1",
+ "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
+ "message": "Pixellx Pro 1.0.1: Google ads for free users (small banner, save-time ad), licence removes ads, menu font fix",
+ "sha256": "9dd9d73953d10f0c8149792835a06b4cbe00fc20b49faa62a919996b935891eb",
+ "size": 277055808,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v86-to-v87/Pixellx-Pro-v86-to-v87.patch",
+ "patchSha256": "7639870513fac342d6399fb59343c8ca0bb0f11d9adb9b42f29e89c0016b8e73",
+ "patchSize": 2042486,
+ "baseSha256": "a6987a9e74cd7c2419e017eac987dee62d2fdd68a25e7676b070b6d95a5eefe6"
 }
