@@ -1,13 +1,13 @@
 {
- "version": 97,
- "versionCode": 97,
- "versionName": "1.0.6",
+ "version": 98,
+ "versionCode": 98,
+ "versionName": "1.0.7",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.6: menu font size fix",
- "sha256": "abcfac7245bd714cc8df7b85f0323f1161c6393bd90aa5df461b0b22bec62d47",
- "size": 277240643,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v91-to-v92/Pixellx-Pro-v91-to-v92.patch",
- "patchSha256": "40b8dfa06b8c8dac88764e7150aee05bb025c7d73e787a6875a765728424a5c1",
- "patchSize": 533843,
- "baseSha256": "773a2b581a4da5f91e60f11db72f8bc12de3ea1de66b9c8db66496f4a0102ce3"
+ "message": "Pixellx Pro 1.0.7: menu THEME FONT LICENCE match",
+ "sha256": "615c1fbd2d214df52b289b9526994c7fb3f4b01c1127db64d7675d3fd43c7402",
+ "size": 277240642,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v92-to-v93/Pixellx-Pro-v92-to-v93.patch",
+ "patchSha256": "8b331b557b3496526fcf4dfd0eb83d85a22336f52c838f3f4e036e55b0103144",
+ "patchSize": 533853,
+ "baseSha256": "abcfac7245bd714cc8df7b85f0323f1161c6393bd90aa5df461b0b22bec62d47"
 }
