@@ -1,13 +1,13 @@
 {
- "version": 100,
- "versionCode": 100,
- "versionName": "1.0.9",
+ "version": 101,
+ "versionCode": 101,
+ "versionName": "1.0.10",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.9: Remove BG white subject fix",
- "sha256": "cad2bb8659a5e801252e133ab33e38427598614f5fe857016d4780539c999773",
- "size": 277240518,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v93-to-v94/Pixellx-Pro-v93-to-v94.patch",
- "patchSha256": "b8350802835d2f5cbea9518032f92341ccc772ae78596798c93fb8a6aed6b8b0",
- "patchSize": 555897,
- "baseSha256": "615c1fbd2d214df52b289b9526994c7fb3f4b01c1127db64d7675d3fd43c7402"
+ "message": "Pixellx Pro 1.0.10: Remove BG building/object fix",
+ "sha256": "5f73e1933f451ea2f78d45398fd13d197fdb77564f58e705065c73d5de7eb989",
+ "size": 277244613,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v94-to-v95/Pixellx-Pro-v94-to-v95.patch",
+ "patchSha256": "3deeb276d8019e11aba91d7cb6ed1dc3a0f47f8758681f1864deae8fa32423c9",
+ "patchSize": 560830,
+ "baseSha256": "cad2bb8659a5e801252e133ab33e38427598614f5fe857016d4780539c999773"
 }
