@@ -1,13 +1,13 @@
 {
- "version": 108,
- "versionCode": 108,
- "versionName": "1.0.17",
+ "version": 109,
+ "versionCode": 109,
+ "versionName": "1.0.18",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.17: anti-tamper protection",
- "sha256": "74a706a9f963bdbca94f7aad11226aa9dc2e5694becebc9d7211b09d578ea8cb",
- "size": 277253071,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v101-to-v102c/Pixellx-Pro-v101-to-v102.patch",
- "patchSha256": "b3d2862d0e78e9540a8c971d4508e1826c67d801770a0ec46e64384b4a9b9f4f",
- "patchSize": 538063,
- "baseSha256": "5e1fb6e74386c350eff07ecd1dd089fa85cc233d5ffd9c95355d63b82d9c5353"
+ "message": "Pixellx Pro 1.0.18: floral dynamic background",
+ "sha256": "b4aea2dc0da999fbd2c9ee10bef8f52bd14a6d16fc62d2b5514517866aeb692e",
+ "size": 277265375,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v102-to-v103/Pixellx-Pro-v102-to-v103.patch",
+ "patchSha256": "00f5dfa564dbe8ef0febe3bfa3e30962b8e8ed54a916f8ebfb33cab3e86ee948",
+ "patchSize": 551535,
+ "baseSha256": "74a706a9f963bdbca94f7aad11226aa9dc2e5694becebc9d7211b09d578ea8cb"
 }
