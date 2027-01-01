@@ -1,13 +1,13 @@
 {
- "version": 104,
- "versionCode": 104,
- "versionName": "1.0.13",
+ "version": 105,
+ "versionCode": 105,
+ "versionName": "1.0.14",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.13: Remove BG crisp checkerboard/white mosque fix",
- "sha256": "5f013454c98c40cc28573f493da7bff1ad9d9e0493ad9de12aed8ad574a3d8f0",
- "size": 277248709,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v97-to-v98/Pixellx-Pro-v97-to-v98.patch",
- "patchSha256": "4c4ad203a737c6ad21a98c46ce86096cc11361f2c160fa860696ad6d3995717b",
- "patchSize": 524475,
- "baseSha256": "ea8e4fae735ea56ae4215fcfa026d948acea83b258f4e89a555bbab16d6bec14"
+ "message": "Pixellx Pro 1.0.14: Royal Gold licence dialog",
+ "sha256": "203d7ca26006260c0698647a466b5df177f2cbe21dfef430ed4deb0e144e6317",
+ "size": 277247561,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v98-to-v99/Pixellx-Pro-v98-to-v99.patch",
+ "patchSha256": "2c3e0d163cc48dea796a169593b9f18cfbb03e211238464e48f9c041499b6d08",
+ "patchSize": 535170,
+ "baseSha256": "5f013454c98c40cc28573f493da7bff1ad9d9e0493ad9de12aed8ad574a3d8f0"
 }
