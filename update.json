@@ -1,13 +1,13 @@
 {
- "version": 106,
- "versionCode": 106,
- "versionName": "1.0.15",
+ "version": 107,
+ "versionCode": 107,
+ "versionName": "1.0.16",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.15: licence key required to use app",
- "sha256": "8843fa66ac2ea11ed4db650990824d401f77af06276e389d981ae48d18579c0f",
- "size": 277246999,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v98-to-v100/Pixellx-Pro-v98-to-v100.patch",
- "patchSha256": "76c8a9649bb26c9859a50289f06dc2ea45af3624c32f161fc0f61eda69006a44",
- "patchSize": 535705,
- "baseSha256": "5f013454c98c40cc28573f493da7bff1ad9d9e0493ad9de12aed8ad574a3d8f0"
+ "message": "Pixellx Pro 1.0.16: Remove BG inner white holes fixed",
+ "sha256": "5e1fb6e74386c350eff07ecd1dd089fa85cc233d5ffd9c95355d63b82d9c5353",
+ "size": 277247001,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v100-to-v101/Pixellx-Pro-v100-to-v101.patch",
+ "patchSha256": "b3e4654d62ba495aa093c2ed2bf9d996b0b9144ee4dd96bf389dd83cf17f0c49",
+ "patchSize": 525011,
+ "baseSha256": "8843fa66ac2ea11ed4db650990824d401f77af06276e389d981ae48d18579c0f"
 }
