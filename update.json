@@ -1,13 +1,13 @@
 {
- "version": 105,
- "versionCode": 105,
- "versionName": "1.0.14",
+ "version": 106,
+ "versionCode": 106,
+ "versionName": "1.0.15",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.14: Royal Gold licence dialog",
- "sha256": "203d7ca26006260c0698647a466b5df177f2cbe21dfef430ed4deb0e144e6317",
- "size": 277247561,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v98-to-v99/Pixellx-Pro-v98-to-v99.patch",
- "patchSha256": "2c3e0d163cc48dea796a169593b9f18cfbb03e211238464e48f9c041499b6d08",
- "patchSize": 535170,
- "baseSha256": "5f013454c98c40cc28573f493da7bff1ad9d9e0493ad9de12aed8ad574a3d8f0"
+ "message": "Pixellx Pro 1.0.15: licence key required to use app",
+ "sha256": "8843fa66ac2ea11ed4db650990824d401f77af06276e389d981ae48d18579c0f",
+ "size": 277246999,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v99-to-v100/Pixellx-Pro-v99-to-v100.patch",
+ "patchSha256": "c98156a175e0cba606f9377b0dc916d23dff6b8dbfe606d9d65dd9d00639f46b",
+ "patchSize": 535705,
+ "baseSha256": "203d7ca26006260c0698647a466b5df177f2cbe21dfef430ed4deb0e144e6317"
 }
