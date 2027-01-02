@@ -1,13 +1,13 @@
 {
- "version": 110,
- "versionCode": 110,
- "versionName": "1.0.19",
+ "version": 112,
+ "versionCode": 112,
+ "versionName": "1.0.21",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.19: crash fix",
- "sha256": "497409151c1f3a0f71c371bd6146b0815d4f52dda50ecc4dcb41bac67000a562",
- "size": 277265374,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v103-to-v104/Pixellx-Pro-v103-to-v104.patch",
- "patchSha256": "8ef4bc15452731e9cd4a4ca666c51f7e39c3fb1d14a14c289857680295698184",
- "patchSize": 538106,
- "baseSha256": "b4aea2dc0da999fbd2c9ee10bef8f52bd14a6d16fc62d2b5514517866aeb692e"
+ "message": "Pixellx Pro 1.0.21: LICENCE menu removed, crash fix included",
+ "sha256": "73c7171f13576c55484d82ae929b88bd14e42e8f0447a92bdf8b27f973f7853e",
+ "size": 277265389,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v105-to-v106/Pixellx-Pro-v105-to-v106.patch",
+ "patchSha256": "1a6edfd4972ffddbd9794cb9f24133ee9cecc62d25c473db5a95a59d82ab7eda",
+ "patchSize": 538096,
+ "baseSha256": "e6dda1a11719644ab768a3f36c59203cd61094d9c4dffbb599b3312f4fea5bec"
 }
