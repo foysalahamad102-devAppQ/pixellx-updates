@@ -1,12 +1,32 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
+ "versionCode": 9,
+ "versionName": "1.8",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "ALAPON 1.7: Realme call crash fix",
- "sha256": "3eb6b7c5d59ac91b596eb4cdd8bd4c0b8f2919147321e28b3714c4c795836065",
- "size": 57742095,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.6-to-v1.7/ALAPON-v1.6-to-v1.7.patch",
- "patchSha256": "5921f337abb8e7a6be14b9a172f7e210dfab6ead0e287a23163a80704f5ccb06",
- "patchSize": 1130448,
- "baseSha256": "938db52aa9763ac0b48fbbdced69666f2fda612869bdd10a4d29435235de7b35"
+ "message": "ALAPON 1.8: call crash fix + crash log",
+ "sha256": "3fccc4e5451d7efabcf29c1989b6bc669da6d6d52e56c8ebe2cebada542f0e16",
+ "size": 57742034,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.7-to-v1.8/ALAPON-v1.7-to-v1.8.patch",
+ "patchSha256": "9115568bfb2ad073f55b813e30de57f69ba80f7bee351c581cee73effc9284f1",
+ "patchSize": 1140193,
+ "baseSha256": "3eb6b7c5d59ac91b596eb4cdd8bd4c0b8f2919147321e28b3714c4c795836065",
+ "patches": [
+  {
+   "baseVersionCode": 6,
+   "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.5-to-v1.8/ALAPON-v1.5-to-v1.8.patch",
+   "patchSha256": "1439ac6a48d1a1511c4fd47842fb2a2fcf232647184b6e931f291a67a95b1d56",
+   "patchSize": 1140194
+  },
+  {
+   "baseVersionCode": 7,
+   "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.6-to-v1.8/ALAPON-v1.6-to-v1.8.patch",
+   "patchSha256": "64ba57737c67f83e923eb8cad5c87408487570700399456d8df535cfbbc24c31",
+   "patchSize": 1140194
+  },
+  {
+   "baseVersionCode": 8,
+   "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.7-to-v1.8/ALAPON-v1.7-to-v1.8.patch",
+   "patchSha256": "9115568bfb2ad073f55b813e30de57f69ba80f7bee351c581cee73effc9284f1",
+   "patchSize": 1140193
+  }
+ ]
 }
