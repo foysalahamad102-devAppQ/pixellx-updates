@@ -1,12 +1,12 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
+ "versionCode": 8,
+ "versionName": "1.7",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "ALAPON 1.6: in-app auto update",
- "sha256": "938db52aa9763ac0b48fbbdced69666f2fda612869bdd10a4d29435235de7b35",
- "size": 57745109,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.5-to-v1.6/ALAPON-v1.5-to-v1.6.patch",
- "patchSha256": "f907c3b05eb1bdf4065c65d659c90de1c4c1d7dd9cc9a2d1ae61c7dbe53208ec",
- "patchSize": 95623,
- "baseSha256": "c8871dfb1a6a20af6a23de142fbe2b93e203b1a3eb3567cb9023561e27702c4f"
+ "message": "ALAPON 1.7: Realme call crash fix",
+ "sha256": "3eb6b7c5d59ac91b596eb4cdd8bd4c0b8f2919147321e28b3714c4c795836065",
+ "size": 57742095,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-alapon-v1.6-to-v1.7/ALAPON-v1.6-to-v1.7.patch",
+ "patchSha256": "5921f337abb8e7a6be14b9a172f7e210dfab6ead0e287a23163a80704f5ccb06",
+ "patchSize": 1130448,
+ "baseSha256": "938db52aa9763ac0b48fbbdced69666f2fda612869bdd10a4d29435235de7b35"
 }
