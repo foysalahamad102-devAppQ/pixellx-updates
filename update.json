@@ -1,13 +1,13 @@
 {
- "version": 113,
- "versionCode": 113,
- "versionName": "1.0.22",
+ "version": 115,
+ "versionCode": 115,
+ "versionName": "1.0.24",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.22: floral touch ripple fix, default MODIFIED BY FOYSAL canvas",
- "sha256": "605550cee691e16fa0aba33aca19fba3d0319123214259aa8bc4da991b5c5506",
- "size": 277265390,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v106-to-v107/Pixellx-Pro-v106-to-v107.patch",
- "patchSha256": "e4f8d962ccda0b95d623b8b899f2be657db0de2f3b9408625d012bb49ef77a55",
- "patchSize": 532246,
- "baseSha256": "73c7171f13576c55484d82ae929b88bd14e42e8f0447a92bdf8b27f973f7853e"
+ "message": "Pixellx Pro 1.0.24: floral flowers/badge/ripple in all empty space incl middle bands",
+ "sha256": "7e2284fb1c684f15f00d82248b004acc49188314d85349d492bd510212fc98b9",
+ "size": 277265391,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v107-to-v109/Pixellx-Pro-v107-to-v109.patch",
+ "patchSha256": "ef51f89e1cb86d892b3d74e6d2a69ee6dec660c18b3c895bb6b65c8ca9f98d96",
+ "patchSize": 531692,
+ "baseSha256": "605550cee691e16fa0aba33aca19fba3d0319123214259aa8bc4da991b5c5506"
 }
