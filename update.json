@@ -1,13 +1,13 @@
 {
- "version": 117,
- "versionCode": 117,
- "versionName": "1.0.26",
+ "version": 116,
+ "versionCode": 116,
+ "versionName": "1.0.25",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.26: font categories Bangla>English>Arabic, meaningful headings, real font names (incl 1.0.25 security)",
- "sha256": "24769771400a90157005d14d1a76028a3fb9dd506bb0951c7064ec24ab20b23c",
- "size": 277270301,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v107-to-v111/Pixellx-Pro-v107-to-v111.patch",
- "patchSha256": "c4f2e7ace9f3a098503380a140af7115523050b2ebd77999004e28bb5b4ff058",
- "patchSize": 566010,
- "baseSha256": "605550cee691e16fa0aba33aca19fba3d0319123214259aa8bc4da991b5c5506"
+ "message": "Pixellx Pro 1.0.25: security - guard always awake, licence expiry enforced",
+ "sha256": "9f80cd6b0757f877b81a6404728949301f83633edc4fe792f0d954ca0a909e3b",
+ "size": 277270427,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v109-to-v110/Pixellx-Pro-v109-to-v110.patch",
+ "patchSha256": "fae0cfb77a0f65ee52b541a1e9ba659ed7b7d1f22304646679732bcc8e0f2ea8",
+ "patchSize": 541297,
+ "baseSha256": "7e2284fb1c684f15f00d82248b004acc49188314d85349d492bd510212fc98b9"
 }
