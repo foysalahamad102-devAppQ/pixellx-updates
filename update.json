@@ -1,13 +1,13 @@
 {
- "version": 112,
- "versionCode": 112,
- "versionName": "1.0.21",
+ "version": 113,
+ "versionCode": 113,
+ "versionName": "1.0.22",
  "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases",
- "message": "Pixellx Pro 1.0.21: LICENCE menu removed, crash fix included",
- "sha256": "73c7171f13576c55484d82ae929b88bd14e42e8f0447a92bdf8b27f973f7853e",
- "size": 277265389,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v105-to-v106/Pixellx-Pro-v105-to-v106.patch",
- "patchSha256": "1a6edfd4972ffddbd9794cb9f24133ee9cecc62d25c473db5a95a59d82ab7eda",
- "patchSize": 538096,
- "baseSha256": "e6dda1a11719644ab768a3f36c59203cd61094d9c4dffbb599b3312f4fea5bec"
+ "message": "Pixellx Pro 1.0.22: floral touch ripple fix, default MODIFIED BY FOYSAL canvas",
+ "sha256": "605550cee691e16fa0aba33aca19fba3d0319123214259aa8bc4da991b5c5506",
+ "size": 277265390,
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v106-to-v107/Pixellx-Pro-v106-to-v107.patch",
+ "patchSha256": "e4f8d962ccda0b95d623b8b899f2be657db0de2f3b9408625d012bb49ef77a55",
+ "patchSize": 532246,
+ "baseSha256": "73c7171f13576c55484d82ae929b88bd14e42e8f0447a92bdf8b27f973f7853e"
 }
