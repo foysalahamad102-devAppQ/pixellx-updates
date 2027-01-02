@@ -1,8 +1,8 @@
 {
- "versionCode": 6,
- "versionName": "2.4",
- "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-admin-v2.4/Pixellx-Licence-Admin-v2.4.apk",
- "message": "Pixellx Licence Admin 2.4: in-app auto update",
- "sha256": "76bf8ad287f2a904602e95a387336f49e6468cff3de26a0c8f684e581bfa8b85",
- "size": 217591
+ "versionCode": 7,
+ "versionName": "2.5",
+ "url": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-admin-v2.5/Pixellx-Licence-Admin-v2.5.apk",
+ "message": "Pixellx Licence Admin 2.5: Admin password মনে থাকবে",
+ "sha256": "e6daf98e1d89d51834faa93a8b19a30d7af6e77da6fe67bfc182f1cac28acae7",
+ "size": 221687
 }
