@@ -6,8 +6,8 @@
  "message": "Pixellx Pro 1.0.18: floral dynamic background",
  "sha256": "b4aea2dc0da999fbd2c9ee10bef8f52bd14a6d16fc62d2b5514517866aeb692e",
  "size": 277265375,
- "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v102-to-v103/Pixellx-Pro-v102-to-v103.patch",
- "patchSha256": "00f5dfa564dbe8ef0febe3bfa3e30962b8e8ed54a916f8ebfb33cab3e86ee948",
- "patchSize": 551535,
- "baseSha256": "74a706a9f963bdbca94f7aad11226aa9dc2e5694becebc9d7211b09d578ea8cb"
+ "patchUrl": "https://github.com/foysalahamad102-devAppQ/pixellx-updates/releases/download/patch-v100-to-v103/Pixellx-Pro-v100-to-v103.patch",
+ "patchSha256": "0fe4769d63272e23848ec5d9acd4c362a104094b83d4315a04f30b0a24d454d0",
+ "patchSize": 558729,
+ "baseSha256": "8843fa66ac2ea11ed4db650990824d401f77af06276e389d981ae48d18579c0f"
 }
